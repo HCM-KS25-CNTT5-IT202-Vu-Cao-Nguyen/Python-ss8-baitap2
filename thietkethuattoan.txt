@@ -1,0 +1,90 @@
+BẮT ĐẦU
+
+Khởi tạo:
+shop_name = ""
+product_name = ""
+description = ""
+category = ""
+keywords = ""
+discount_codes = ""
+
+Lặp vô hạn
+
+    Hiển thị menu
+
+    Nhập lựa chọn
+
+    Nếu lựa chọn không phải số
+        Thông báo lỗi
+        Tiếp tục
+
+    Nếu lựa chọn ngoài 1-5
+        Thông báo lỗi
+        Tiếp tục
+
+    Nếu chọn 1
+
+        Nhập tên shop
+        Kiểm tra rỗng
+
+        Nhập tên sản phẩm
+
+        Nhập mô tả
+        Kiểm tra rỗng
+
+        Nhập danh mục
+
+        Nhập từ khóa
+
+        Chuẩn hóa dữ liệu
+
+        Hiển thị báo cáo
+
+    Nếu chọn 2
+
+        Kiểm tra tên shop tồn tại
+
+        Chuẩn hóa:
+            strip()
+            lower()
+            thay khoảng trắng bằng "-"
+            thêm "shop-"
+
+        Hiển thị kết quả
+
+    Nếu chọn 3
+
+        Nhập mã giảm giá
+
+        Kiểm tra:
+            không rỗng
+            không có khoảng trắng
+            độ dài hợp lệ
+            viết hoa
+            chữ và số
+            bắt đầu bằng SALE
+
+        Nếu hợp lệ
+            thêm vào danh sách mã giảm giá
+
+    Nếu chọn 4
+
+        Kiểm tra mô tả tồn tại
+
+        Nhập từ khóa cần tìm
+
+        Nhập từ khóa thay thế
+
+        Đếm số lần xuất hiện
+
+        Nếu tìm thấy
+            thay thế
+            hiển thị kết quả
+
+        Ngược lại
+            thông báo không tìm thấy
+
+    Nếu chọn 5
+        Thoát chương trình
+
+KẾT THÚC

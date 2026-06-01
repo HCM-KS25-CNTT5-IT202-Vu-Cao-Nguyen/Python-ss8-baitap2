@@ -1,0 +1,60 @@
+Chức năng 1: Nhập dữ liệu sản phẩm và xem báo cáo thống kê
+
+Input
+Dữ liệu	Kiểu dữ liệu
+Tên shop	String
+Tên sản phẩm	String
+Mô tả sản phẩm	String
+Danh mục sản phẩm	String
+Danh sách từ khóa	String
+
+Output
+Tên shop đã loại bỏ khoảng trắng đầu cuối
+Tên sản phẩm đã chuẩn hóa
+Mô tả sản phẩm đã chuẩn hóa
+Độ dài mô tả
+Danh mục sản phẩm dạng chữ thường
+Danh sách từ khóa sau khi chuẩn hóa
+Số lượng từ khóa
+Mô tả dạng chữ thường
+Mô tả dạng chữ hoa
+
+
+Chức năng 2: Chuẩn hóa tên Shop
+
+Input
+Tên shop (String)
+Output
+
+Tên shop ban đầu
+Tên shop sau chuẩn hóa
+
+Input:
+" Rikkei Education Mall "
+
+Output:
+shop-rikkei-education-mall
+
+
+
+Chức năng 3: Kiểm tra mã giảm giá
+
+Input
+Mã giảm giá (String)
+
+Output
+Thông báo hợp lệ hoặc không hợp lệ
+Lý do lỗi nếu không hợp lệ
+Danh sách mã giảm giá hiện tại nếu hợp lệ
+
+
+Chức năng 4: Tìm kiếm và thay thế từ khóa
+
+Input
+Từ khóa cần tìm
+Từ khóa thay thế
+
+Output
+Số lần xuất hiện
+Mô tả sau khi thay thế
+Thông báo không tìm thấy nếu từ khóa không tồn tại
